@@ -1,7 +1,8 @@
 {
   "name": "ua-switch",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "private": true,
+  "license": "MIT",
   "description": "Switch browser User-Agent per profile",
   "type": "module",
   "scripts": {

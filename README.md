@@ -28,3 +28,9 @@ pnpm build            # 产物：.output/chrome-mv3
 pnpm build:firefox    # 产物：.output/firefox-mv2
 pnpm zip && pnpm zip:firefox
 ```
+
+## 协议
+
+代码以 MIT 协议开源，见 [LICENSE](LICENSE)。
+
+界面字体为 [Victor Mono](https://github.com/rubjo/victor-mono)（作者 Rune Bjørnerås），按 SIL Open Font License 1.1 分发，授权全文见 [public/fonts/OFL.txt](public/fonts/OFL.txt)。
