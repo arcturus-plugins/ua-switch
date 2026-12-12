@@ -2,7 +2,7 @@
   "name": "ua-switch",
   "version": "2.1.4",
   "private": true,
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "description": "Switch browser User-Agent per profile",
   "type": "module",
   "scripts": {
